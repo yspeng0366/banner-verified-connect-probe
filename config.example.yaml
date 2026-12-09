@@ -1,0 +1,7 @@
+# Configuration for banner-verified-connect-probe
+# All numeric values are examples; adjust to your environment.
+
+suspicious_connect_ms: 1.0   # (float) Connect latency (ms) below which a successful connect is considered suspicious.
+# Example values:
+#   0.5   # Very aggressive sandbox – flag connects faster than 0.5 ms.
+#   2.0   # More tolerant environment – only flag sub‑2 ms connects.
